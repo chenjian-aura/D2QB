@@ -4,7 +4,7 @@
 
 **Affiliation:** East China Normal University, Shanghai, China; Shanghai Innovation Institute, Shanghai, China
 
-**Contact:** {chenjian_04, yxwang, hzhao}@stu.ecnu.edu.cn, bjiang@deit.ecnu.edu.cn, {amzhou, hqian}@cs.ecnu.edu.cn
+**Contact:** {chenjian_04, yxwang, hzhao}@stu.ecnu.edu.cn, {bjiang}@deit.ecnu.edu.cn, {amzhou, hqian}@cs.ecnu.edu.cn
 
 <sup>†</sup> Corresponding author.
 
