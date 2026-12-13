@@ -1,0 +1,46 @@
+{
+  "agent0": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "agent1": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "agent2": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "agent3": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "agent4": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "run_system1": true,
+  "run_system2": true,
+  "run_system3": true,
+  "chunk_size": 3000,
+  "chunk_overlap": 100,
+  "chunk_strategy": "fixed",
+  "knowledge_pair_total": 20,
+  "concurrent_workers": 4,
+  "combination_size": 2,
+  "input_dir": "input",
+  "process_dir": "process",
+  "output_dir": "output",
+  "verbose": false,
+  "steps": []
+}

@@ -1,0 +1,11 @@
+**Document Introduction:**  
+This book introduces agents from multiple angles: definition, construction frameworks, tool use, training, and more. It also includes practical cases and exercises.
+
+**Student Profile:**  
+College students majoring in Advertising or Chinese Language and Literature, with no computer science background.
+
+**Exam Focus:**  
+We do not expect students to fully master theoretical knowledge. Instead, we hope they can leverage large language models—or even build their own agents—in daily life, office work, and academic research to improve efficiency or performance.
+
+**Question Type Preference:**  
+Generate scenario-based free-response questions. Respondents must write full answers—no fill-in-the-blank or multiple choice.

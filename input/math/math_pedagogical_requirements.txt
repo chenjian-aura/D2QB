@@ -1,0 +1,11 @@
+**Document Introduction:**  
+Covers core linear algebra topics: vector spaces, matrices, linear transformations, eigenvalue theory, orthogonality, and least squares. Integrates modern applied perspectives.
+
+**Student Profile:**  
+Second-year undergraduate science/engineering students. Completed calculus. Possess basic logical reasoning and abstract thinking skills.
+
+**Exam Focus:**  
+Tests understanding of core concepts and ability to apply them to concrete mathematical problems. Emphasizes translation from abstract theory to specific computations and proofs.
+
+**Question Type Preference:**  
+Primarily mathematical computation and proof questions. Each problem statement is clear, self-contained, and concise.

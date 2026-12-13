@@ -1,0 +1,11 @@
+**Document Introduction:**
+This book introduces agents from multiple angles: definition, construction frameworks, tool use, training, and more. It also includes practical cases and exercises.
+
+**Student Profile:**
+First-year master's student with solid LLM knowledge.
+
+**Exam Focus:**
+Comprehensive practical assessment of knowledge related to building multi-framework agents, methods and model deployment, and training, as well as the ability to debug common code issues.
+
+**Question Type Preference:**
+Scenario-based questions, including short-answer questions on relevant knowledge points, and code-based questions that ask students to debug, write functional functions, and propose design solutions.
