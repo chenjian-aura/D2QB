@@ -1,45 +1,40 @@
+<div align="center">
+
 # D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning
 
-**Authors:** Jian Chen, Yixuan Wang, Hang Zhao, Bo Jiang, Aimin Zhou, Hong Qian<sup>†</sup>
+**Jian Chen, Yixuan Wang, Hang Zhao, Bo Jiang, Aimin Zhou and
+Hong Qian<sup>*</sup>**<br>
+<small>(*Corresponding author)</small><br>
+East China Normal University, Shanghai, China<br>
+Shanghai Innovation Institute, Shanghai, China
 
-**Affiliation:** East China Normal University, Shanghai, China; Shanghai Innovation Institute, Shanghai, China
+<a href='https://github.com/chenjian-aura/D2QB'><img src='https://img.shields.io/badge/GitHub-D2QB-blue'></a>
+<a href='#'><img src='https://img.shields.io/badge/Paper-PDF-orange'></a>
 
 **Contact:** {chenjian_04, yxwang, hzhao}@stu.ecnu.edu.cn, {bjiang}@deit.ecnu.edu.cn, {amzhou, hqian}@cs.ecnu.edu.cn
 
-<sup>†</sup> Corresponding author.
+</div>
+<!-- markdown break: force parser to end html block -->
 
-# Abstract
+🎉 Welcome to D2QB! This is the official repository for our paper
+**D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning**,
+accepted to **AAAI 2027**.
 
-The rise of large-scale personalized learning has increased the need for
-question banks that are both scalable and personalized. However, existing
-automatic generation methods still fall short in bank-level knowledge planning,
-leading to poor knowledge allocation, limited personalization, and weak
-scalability across disciplines and bank sizes.
+## 🔔 Abstract
 
-In this work, we propose D2QB (Document-to-Question Bank), a unified framework
-for personalized question bank generation across diverse disciplines. D2QB
-simulates expert workflows by first transforming pedagogical requirements into
-personalized instructional principles. Then, it constructs a Pedagogical
-Knowledge Graph with importance and relevance annotations and introduces an
-Importance–Relevance–Diversity (IRD) selection mechanism for intelligent
-knowledge planning. Finally, a memory-guided question design strategy with a
-refinement mechanism preserves question diversity and correctness during
-large-scale generation.
+The rise of large-scale personalized learning has increased the need for question banks that are both scalable and personalized. However, existing automatic generation methods still fall short in bank-level knowledge planning, leading to poor knowledge allocation, limited personalization, and weak scalability across disciplines and bank sizes. In this work, we propose D2QB (Document-to-Question Bank), a unified framework for personalized question bank generation across diverse disciplines. D2QB simulates expert workflows by first transforming pedagogical requirements into personalized instructional principles. Then, it constructs a Pedagogical Knowledge Graph with importance and relevance annotations and introduces an Importance–Relevance–Diversity (IRD) selection mechanism for intelligent knowledge planning. Finally, a memory-guided question design strategy with a refinement mechanism preserves question diversity and correctness during large-scale generation. Experiments across four disciplines show that D2QB achieves the highest average rank among compared methods, including both existing frameworks and the LLM-only baseline, on overall knowledge planning, pedagogical alignment, and question quality preservation. D2QB also adapts to varying pedagogical requirements while maintaining stable performance as question bank size and knowledge combination complexity increase. These results indicate that D2QB provides a scalable and reliable framework for automated personalized question bank generation across disciplines.
 
-Experiments across four disciplines show that D2QB achieves the highest average
-rank among compared methods, including both existing frameworks and the
-LLM-only baseline, on overall knowledge planning, pedagogical alignment, and
-question quality preservation. D2QB also adapts to varying pedagogical
-requirements while maintaining stable performance as question bank size and
-knowledge combination complexity increase. These results indicate that D2QB
-provides a scalable and reliable framework for automated personalized question
-bank generation across disciplines.
+## 🎓 Architecture
 
-# Methodology
+<div align="center">
+<img src="assets/framework.png" width="900" />
+</div>
 
-![D2QB framework](assets/framework.png)
+Overview of D2QB. Pedagogical requirements are first transformed into instructional principles for personalized generation. Educational documents are then organized into a Pedagogical Knowledge Graph with importance and relevance annotations for intelligent knowledge planning. Candidate knowledge combinations are selected through the IRD mechanism, followed by memory-guided question design and refinement for scalable, high-quality question generation.
 
-## Get Started
+---
+
+## 🚀 Quick Start
 
 ```bash
 pip install -r requirements.txt
@@ -47,8 +42,8 @@ cp d2qb/settings.example.json d2qb/settings.json
 # edit d2qb/settings.json with your model API credentials
 ```
 
-Download and prepare the source documents first (see [prepare_data.md](prepare_data.md)).
-Then run from the repository root:
+Download and prepare the source documents first (see [prepare_data.md](prepare_data.md)),
+then run from the repository root:
 
 ```bash
 python d2qb/main.py \
@@ -66,26 +61,27 @@ python d2qb/main.py \
   --knowledge_tuple_size 3
 ```
 
-Or use the wrapper:
+Or use the wrapper script:
 
 ```bash
 bash scripts/run_d2qb.sh 3 math-tuple3
 ```
 
-## Input
+See [`d2qb/README.md`](d2qb/README.md) for all arguments and intermediate artifacts,
+and [`evaluate/README.md`](evaluate/README.md) for evaluation usage and metrics.
+
+---
+
+## 📝 Input & Data
 
 The pipeline requires two text files:
 
-| Input | Description |
-|---|---|
-| Content document | The textbook chapter or lecture notes to generate questions from, e.g. `input/math/linear_algribra_duke.txt` |
-| Teaching request | Student profile, exam focus, and question-type preferences, e.g. `input/math/math_pedagogical_requirements.txt` |
+- **Content document**: The textbook chapter or lecture notes to generate questions from, e.g. `input/math/linear_algribra_duke.txt`
+- **Teaching request**: Student profile, exam focus, and question-type preferences, e.g. `input/math/math_pedagogical_requirements.txt`
 
 Teaching requests, human-annotated knowledge graphs, and rubrics are provided
 under `input/`. The full source documents are **not** included; download and
 prepare them from the original sources following [prepare_data.md](prepare_data.md).
-
-### Data sources
 
 | Domain | Source |
 |---|---|
@@ -95,19 +91,12 @@ prepare them from the original sources following [prepare_data.md](prepare_data.
 | Philosophy | *A History of Western Philosophy*, Book Two |
 
 Source documents were cleaned and, where needed, translated for pipeline input.
-The teaching requests, human-annotated knowledge graphs, and rubrics under
-`input/` were prepared for this work. Please consult each original source for
-its license and redistribution terms before reusing the documents.
 
-## Output
+---
 
-Final questions are written to:
+## 📦 Output
 
-```
-output/<experiment_name>/<question_id>.txt
-```
-
-Each file contains:
+Final questions are written to `output/<experiment_name>/<question_id>.txt`:
 
 ```
 ## Question Content
@@ -123,27 +112,14 @@ Each file contains:
 ...
 ```
 
-Intermediate artifacts (chunks, knowledge graph, knowledge tuples, question
-ideas, memory, token logs) are written to `process/<experiment_name>/`.
+Intermediate artifacts are written to `process/<experiment_name>/`.
 
-## Model Configuration
+---
 
-All model and pipeline settings live in `d2qb/settings.json`
-(created from `d2qb/settings.example.json`):
+## ⚙️ Configuration
 
-| Field | Description |
-|---|---|
-| `analyze_agent` | Model used to analyze the teaching request into instructional principles |
-| `reader_agent` | Model used to read document chunks and extract knowledge |
-| `evaluate_agent` | Model used to annotate knowledge importance and relevance |
-| `selection_agent` | Model used for LLM-based knowledge-point selection |
-| `generator_agent` | Model used for idea generation, question generation, and revision |
-| `chunk_size` / `chunk_overlap` | Document chunking granularity |
-| `alpha` / `beta` / `gamma` | Graph-weight combination coefficients |
-| `threshold` | Relevance-matrix cutoff for candidate knowledge pairs |
-| `knowledge_tuple_size` | Knowledge points per question: 2, 3, or 4 |
-
-Each agent entry uses an OpenAI-compatible API:
+All model and pipeline settings live in `d2qb/settings.json` (created from
+`d2qb/settings.example.json`). Each agent entry uses an OpenAI-compatible API:
 
 ```json
 {
@@ -154,5 +130,23 @@ Each agent entry uses an OpenAI-compatible API:
 }
 ```
 
-You may use different models for different agent roles — for example, a stronger
-model for generation and a cheaper one for evaluation.
+Key fields: `analyze_agent`, `reader_agent`, `evaluate_agent`, `selection_agent`,
+`generator_agent`, `chunk_size` / `chunk_overlap`, `alpha` / `beta` / `gamma`,
+`threshold`, and `knowledge_tuple_size`. See `d2qb/settings.example.json` for
+defaults. You may use different models for different agent roles.
+
+---
+
+## 💭 Citation
+
+If you find this repository useful, please consider citing our work:
+
+```bibtex
+@inproceedings{chen2027d2qb,
+  author    = {Jian Chen and Yixuan Wang and Hang Zhao and Bo Jiang and Aimin Zhou and Hong Qian},
+  booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)},
+  title     = {D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning},
+  year      = {2027},
+  address   = {Montreal, Canada}
+}
+```
