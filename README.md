@@ -2,16 +2,16 @@
 
 # A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning
 
-**Jian Chen, Yixuan Wang, Hang Zhao, Bo Jiang, Aimin Zhou and
-Hong Qian<sup>*</sup>**<br>
-<small>(*Corresponding author)</small><br>
-East China Normal University, Shanghai, China<br>
-Shanghai Innovation Institute, Shanghai, China
+**Jian Chen<sup>1</sup>, Yixuan Wang<sup>1</sup>, Hang Zhao<sup>1</sup>, Bo Jiang<sup>1</sup>, Aimin Zhou<sup>1,2</sup>,
+Hong Qian<sup>1,2,*</sup>**<br>
+<small><sup>1</sup>East China Normal University, Shanghai, China<br>
+<sup>2</sup>Shanghai Innovation Institute, Shanghai, China<br>
+<sup>*</sup>Corresponding author</small>
 
 <a href='https://github.com/chenjian-aura/D2QB'><img src='https://img.shields.io/badge/GitHub-D2QB-blue'></a>
 <a href='https://github.com/chenjian-aura/D2QB/raw/main/paper/main.pdf'><img src='https://img.shields.io/badge/Paper-PDF-orange'></a>
 
-**Contact:** {chenjian_04, yxwang, hzhao}@stu.ecnu.edu.cn, {bjiang}@deit.ecnu.edu.cn, {amzhou, hqian}@cs.ecnu.edu.cn
+**Contact:** chenjian_04@stu.ecnu.edu.cn, hqian@cs.ecnu.edu.cn
 
 </div>
 <!-- markdown break: force parser to end html block -->
