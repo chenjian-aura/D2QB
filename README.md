@@ -1,6 +1,6 @@
 <div align="center">
 
-# D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning
+# A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning
 
 **Jian Chen, Yixuan Wang, Hang Zhao, Bo Jiang, Aimin Zhou and
 Hong Qian<sup>*</sup>**<br>
@@ -9,15 +9,15 @@ East China Normal University, Shanghai, China<br>
 Shanghai Innovation Institute, Shanghai, China
 
 <a href='https://github.com/chenjian-aura/D2QB'><img src='https://img.shields.io/badge/GitHub-D2QB-blue'></a>
-<a href='#'><img src='https://img.shields.io/badge/Paper-PDF-orange'></a>
+<a href='https://github.com/chenjian-aura/D2QB/raw/main/paper/main.pdf'><img src='https://img.shields.io/badge/Paper-PDF-orange'></a>
 
 **Contact:** {chenjian_04, yxwang, hzhao}@stu.ecnu.edu.cn, {bjiang}@deit.ecnu.edu.cn, {amzhou, hqian}@cs.ecnu.edu.cn
 
 </div>
 <!-- markdown break: force parser to end html block -->
 
-🎉 Welcome to D2QB! This is the official repository for our paper
-**D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning**,
+🎉 Welcome to **D2QB**! This is the official repository for our paper
+**A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning**,
 accepted to **AAAI 2027**.
 
 ## 🔔 Abstract
@@ -145,7 +145,7 @@ If you find this repository useful, please consider citing our work:
 @inproceedings{chen2027d2qb,
   author    = {Jian Chen and Yixuan Wang and Hang Zhao and Bo Jiang and Aimin Zhou and Hong Qian},
   booktitle = {Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI)},
-  title     = {D2QB: A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning},
+  title     = {A Unified Framework for Bank-Level Question Generation via Pedagogical Knowledge Planning},
   year      = {2027},
   address   = {Montreal, Canada}
 }
