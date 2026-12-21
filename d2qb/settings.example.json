@@ -1,0 +1,39 @@
+{
+  "analyze_agent": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "reader_agent": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "evaluate_agent": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.3
+  },
+  "selection_agent": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "generator_agent": {
+    "url": "https://api.deepseek.com/v1",
+    "api_key": "YOUR_API_KEY_HERE",
+    "model_name": "deepseek-chat",
+    "temperature": 0.7
+  },
+  "chunk_size": 3000,
+  "chunk_overlap": 100,
+  "alpha": 0.5,
+  "beta": 0.2,
+  "gamma": 0.1,
+  "threshold": 0.4,
+  "knowledge_tuple_size": 2
+}

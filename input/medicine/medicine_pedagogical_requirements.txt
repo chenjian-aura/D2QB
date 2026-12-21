@@ -1,0 +1,14 @@
+**Document Introduction**:
+This book is *Emergency Internal Medicine*. The selected content includes Chapters 1 and 2, covering:
+- Diagnostic approaches and management principles for common emergency symptoms
+- Theories related to shock
+
+**Student Profile**:
+Fourth- and fifth-year clinical medical students who have completed core courses in internal medicine, surgery, obstetrics and gynecology, and pediatrics, and possess a foundational knowledge system in both basic and clinical medicine.
+
+**Exam Focus**:
+Etiology assessment: Identify and analyze causes & pathogenesis of emergency symptoms and shock based on patient presentation.
+Management assessment: Select appropriate diagnostic approaches, principles, or treatments based on patient condition.
+
+**Question Type Preference**:
+Single-choice or multiple-choice questions. Each question presents a clinical scenario (chief complaint, signs, test results) and tests relevant knowledge.

@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Pipeline outputs
+process/
+output/
+result/
+evaluate/result/
+
+# Sensitive configuration
+settings.json
+settings-*.json
+!settings.example.json
+
+# Model weights
+evaluate/model/
+*.zip
+
+# Logs
+*.log
