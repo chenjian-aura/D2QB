@@ -48,7 +48,7 @@ class Config:
     memory_tripartition_target_batch_size: int = 50
     memory_tripartition_max_workers: int = 2
     memory_tripartition_overlap_ratio: float = 0.15
-    critique: bool = False
+    critique: bool = True
     memory: bool = True
     resume: bool = False
 
